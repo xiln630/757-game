@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Win / Fail History — Aotearoa Match-3</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/history.css">
+</head>
+<body>
+  <main class="history-page">
+    <header class="history-page__header">
+      <h1 class="history-page__title">Win / Fail History</h1>
+      <p class="history-page__subtitle">Saved in your browser (localStorage)</p>
+      <nav class="history-page__nav">
+        <a class="history-link history-link--primary" href="./index.html">← Back to game</a>
+      </nav>
+    </header>
+
+    <section class="history-summary" aria-label="Summary statistics">
+      <div class="history-summary__card history-summary__card--win">
+        <span class="history-summary__label">Wins</span>
+        <span class="history-summary__value" id="summaryWins">0</span>
+      </div>
+      <div class="history-summary__card history-summary__card--fail">
+        <span class="history-summary__label">Fails</span>
+        <span class="history-summary__value" id="summaryFails">0</span>
+      </div>
+      <div class="history-summary__card">
+        <span class="history-summary__label">Win rate</span>
+        <span class="history-summary__value" id="summaryWinRate">0%</span>
+      </div>
+      <div class="history-summary__card">
+        <span class="history-summary__label">Total games</span>
+        <span class="history-summary__value" id="summaryTotal">0</span>
+      </div>
+    </section>
+
+    <section class="history-table-wrap">
+      <div class="history-table-toolbar">
+        <h2 class="history-table__heading">All results</h2>
+        <button type="button" class="btn btn--clear-history" id="clearHistoryBtn">
+          Clear history
+        </button>
+      </div>
+
+      <div class="history-table-scroll">
+        <table class="history-table" id="historyTable">
+          <thead>
+            <tr>
+              <th scope="col">Result</th>
+              <th scope="col">Level</th>
+              <th scope="col">Score</th>
+              <th scope="col">Target</th>
+              <th scope="col">Moves left</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody id="historyTableBody">
+            <tr>
+              <td colspan="6" class="history-table__empty">No games recorded yet. Play a match on the game page.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="./assets/js/storage.js"></script>
+  <script src="./assets/js/history.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aotearoa Match-3</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="game__header">
+      <h1 class="game__title">Aotearoa Match-3</h1>
+      <p class="game__subtitle">Swap neighbouring gems — match 3 or more in a row or column.</p>
+
+      <div class="level-select" role="group" aria-label="Select level">
+        <button type="button" class="level-btn level-btn--active" data-level="0">Kiwi Beginner</button>
+        <button type="button" class="level-btn" data-level="1">Silver Fern Challenge</button>
+        <button type="button" class="level-btn" data-level="2">Aotearoa Master</button>
+      </div>
+
+      <div class="game__stats">
+        <div class="stat-pill">Level: <span id="levelName">Easy</span></div>
+        <div class="stat-pill">Score: <span id="score">0</span></div>
+        <div class="stat-pill">Target: <span id="targetScore">2000</span></div>
+        <div class="stat-pill">Moves: <span id="moves">30</span></div>
+      </div>
+    </header>
+
+    <div class="board-wrap" id="boardWrap">
+      <div id="board" class="board board--preview" aria-label="10 by 10 game board"></div>
+      <div class="board-fx" id="boardFx" aria-hidden="true"></div>
+      <div class="game-result" id="gameResult" hidden aria-live="polite">
+        <div class="game-result__fx" id="gameResultFx" aria-hidden="true"></div>
+        <div class="game-result__card">
+          <div class="game-result__icon" id="gameResultIcon" aria-hidden="true"></div>
+          <p class="game-result__label" id="gameResultLabel"></p>
+          <h2 class="game-result__title" id="gameResultTitle"></h2>
+          <p class="game-result__detail" id="gameResultDetail"></p>
+        </div>
+      </div>
+    </div>
+    <p id="message" class="game__message">Press Start to play</p>
+
+    <footer class="game__controls">
+      <button type="button" class="btn btn--start" id="actionBtn">Start</button>
+      <a class="history-link" href="./history.html">Win / Fail history</a>
+    </footer>
+  </main>
+
+  <script src="./assets/js/storage.js"></script>
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
