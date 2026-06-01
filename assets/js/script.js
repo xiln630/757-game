@@ -6,9 +6,9 @@ const GEM_TILE_NAMES = ["red", "yellow", "green", "blue", "brown", "orange"];
 const BASE_SCORE = 10;
 
 const LEVELS = [
-  { id: "easy", name: "Kiwi Beginner", moves: 30, targetScore: 2000 },
-  { id: "medium", name: "Silver Fern Challenge", moves: 25, targetScore: 3500 },
-  { id: "hard", name: "Aotearoa Master", moves: 20, targetScore: 5000 },
+  { id: "easy", name: "Kiwi Beginner", moves: 30, targetScore: 1000 },
+  { id: "medium", name: "Silver Fern Challenge", moves: 25, targetScore: 2000 },
+  { id: "hard", name: "Aotearoa Master", moves: 20, targetScore: 3000 },
 ];
 
 const boardEl = document.getElementById("board");
